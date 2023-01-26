@@ -1,10 +1,10 @@
 ## Adding a new Enemy
 
-0. Create a new Java class in the `combatgame.entities.enemies` package, named after the enemy you want to add.
-0. Edit the class declaration so that it extends the `Enemy` class.
-0. Add a constructor that calls the `Enemy` constructor using `super`.
-0. Implement your custom enemy logic by overriding the `performCombatAction(Player)` method.
-0. Create an instance of your new enemy class in the `ENEMY_LIST` array in `App.java`.
+1. Create a new Java class in the `combatgame.entities.enemies` package, named after the enemy you want to add.
+1. Edit the class declaration so that it extends the `Enemy` class.
+1. Add a constructor that calls the `Enemy` constructor using `super`.
+1. Implement your custom enemy logic by overriding the `performCombatAction(Player)` method.
+1. Create an instance of your new enemy class in the `ENEMY_LIST` array in `App.java`.
 
 ### Example
 
