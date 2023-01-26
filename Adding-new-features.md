@@ -78,3 +78,18 @@ public class EvilWizard extends Enemy {
 // App.java:
 
 ...
+
+import combatgame.entities.enemies.EvilWizard;
+
+public class App
+{
+    /**
+     * The list of enemies for the player to fight, in order of appearance.
+     */
+    private static final Enemy[] ENEMY_LIST = new Enemy[]{
+        // TODO: Add your custom Enemy subclasses here.
+        new EvilWizard()
+    };
+
+...
+```
