@@ -64,7 +64,7 @@ public class EvilWizard extends Enemy {
 
     @Override
     public void performCombatAction(Player player) {
-        System.out.println(String.format("The %s launches a fireball at you! It hits both of you!", NAME));
+        System.out.println(String.format("The %s launches a fireball at you! It hits both of you!", this.name));
         player.takeDamage(FIREBALL_DAMAGE);
         this.takeDamage(FIREBALL_DAMAGE);
     }
