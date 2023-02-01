@@ -129,7 +129,7 @@ public class FireBomb extends Item {
 ```Java
 package combatgame.items;
 
-public class FireBomb extends Enemy {
+public class FireBomb extends Item {
     private static final String DEFAULT_NAME = "fire bomb";
 
     private static final String DEFAULT_DESCRIPTION = "A bomb that can be thrown at an enemy, dealing some damage.";
